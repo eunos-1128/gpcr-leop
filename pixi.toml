@@ -1,0 +1,10 @@
+[workspace]
+authors = ["eunos-1128 <eunosium-1128@live.jp>"]
+channels = ["conda-forge"]
+name = "ligand7"
+platforms = ["linux-aarch64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
