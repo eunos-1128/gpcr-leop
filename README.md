@@ -1,3 +1,1 @@
-# Ligand7
-
-## TODO
+# GPCR-Diffleop
