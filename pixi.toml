@@ -1,227 +1,43 @@
 [workspace]
 authors = ["UENO, M. <eunosium-1128@live.jp>"]
-channels = ["pytorch", "pyg", "nvidia", "conda-forge", "https://conda.anaconda.org/milagraph", "main", "r", "msys2"]
+channels = ["conda-forge"]
 channel-priority = "disabled"
-name = "Diffleop"
-platforms = ["linux-64"]
+name = "gpcr-diffleop"
+platforms = ["linux-64", "linux-aarch64"]
 version = "0.1.0"
 
-[tasks]
-
-# [system-requirements]
-# linux = "3.10.0"
-# libc = "2.17"
-# cuda = "12.4"
-
-# [feature.diffleop]
-# channels = ["pytorch", "pyg", "nvidia", "conda-forge", "https://conda.anaconda.org/milagraph", "main", "r", "msys2"]
-# channel-priority = "disabled"
-
-# [feature.diffleop.dependencies]
 [dependencies]
-_libgcc_mutex = { version = "==0.1", build = "main" }
-_openmp_mutex = { version = "==5.1", build = "1_gnu" }
-absl-py = { version = "==0.15.0", build = "pyhd3eb1b0_0" }
-aiohttp = { version = "==3.8.1", build = "py38h7f8727e_1" }
-aiosignal = { version = "==1.2.0", build = "pyhd3eb1b0_0" }
-asttokens = { version = "==2.0.5", build = "pyhd3eb1b0_0" }
-async-timeout = { version = "==4.0.1", build = "pyhd3eb1b0_0" }
-attrs = { version = "==21.4.0", build = "pyhd3eb1b0_0" }
-backcall = { version = "==0.2.0", build = "pyhd3eb1b0_0" }
-biopython = { version = "==1.79", build = "py38h497a2fe_0" }
-blas = { version = "==1.0", build = "mkl" }
-blinker = { version = "==1.4", build = "py38h06a4308_0" }
-boost = { version = "==1.74.0", build = "py38h2b96118_5" }
-boost-cpp = { version = "==1.74.0", build = "h9359b55_0" }
-bottleneck = { version = "==1.3.4", build = "py38hce1f21e_0" }
-brotlipy = { version = "==0.7.0", build = "py38h27cfd23_1003" }
-bzip2 = { version = "==1.0.8", build = "h7f98852_4" }
-c-ares = { version = "==1.18.1", build = "h7f8727e_0" }
-ca-certificates = { version = "==2023.12.12", build = "h06a4308_0" }
-cachetools = { version = "==4.2.2", build = "pyhd3eb1b0_0" }
-cairo = { version = "==1.16.0", build = "h3fc0475_1005" }
-certifi = { version = "==2023.11.17", build = "py38h06a4308_0" }
-cffi = { version = "==1.15.0", build = "py38hd667e15_1" }
-charset-normalizer = { version = "==2.0.12", build = "pyhd8ed1ab_0" }
-click = { version = "==8.0.4", build = "py38h06a4308_0" }
-cryptography = { version = "==3.4.8", build = "py38hd23ed53_0" }
-cuda-nvcc = { version = "==12.3.103", build = "0" }
-cudatoolkit = { version = "==11.3.1", build = "h2bc3f7f_2" }
-cycler = { version = "==0.11.0", build = "pyhd8ed1ab_0" }
-dataclasses = { version = "==0.8", build = "pyh6d0b6a4_7" }
-debugpy = { version = "==1.5.1", build = "py38h295c915_0" }
-decorator = { version = "==5.1.1", build = "pyhd3eb1b0_0" }
-easydict = { version = "==1.9", build = "py_0" }
-entrypoints = { version = "==0.4", build = "py38h06a4308_0" }
-executing = { version = "==0.8.3", build = "pyhd3eb1b0_0" }
-expat = { version = "==2.4.8", build = "h27087fc_0" }
-fontconfig = { version = "==2.14.0", build = "h8e229c2_0" }
-freetype = { version = "==2.10.4", build = "h0708190_1" }
-frozenlist = { version = "==1.2.0", build = "py38h7f8727e_0" }
-glib = { version = "==2.69.1", build = "h4ff587b_1" }
-google-auth = { version = "==2.6.0", build = "pyhd3eb1b0_0" }
-google-auth-oauthlib = { version = "==0.4.1", build = "py_2" }
-greenlet = { version = "==1.1.2", build = "py38hfa26641_2" }
-grpcio = { version = "==1.42.0", build = "py38hce63b2e_0" }
-icu = { version = "==67.1", build = "he1b5a44_0" }
-idna = { version = "==3.3", build = "pyhd3eb1b0_0" }
-importlib-metadata = { version = "==4.11.3", build = "py38h06a4308_0" }
-ipykernel = { version = "==6.13.0", build = "py38h7f3c49e_0" }
-ipython = { version = "==8.3.0", build = "py38h06a4308_0" }
-ipywidgets = { version = "==8.0.4", build = "py38h06a4308_0" }
-jedi = { version = "==0.18.1", build = "py38h06a4308_1" }
-jinja2 = { version = "==3.1.2", build = "pyhd8ed1ab_1" }
-joblib = { version = "==1.1.0", build = "pyhd3eb1b0_0" }
-jpeg = { version = "==9e", build = "h166bdaf_1" }
-jupyter_client = { version = "==7.2.2", build = "py38h06a4308_0" }
-jupyter_core = { version = "==4.10.0", build = "py38h06a4308_0" }
-jupyterlab_widgets = { version = "==3.0.9", build = "pyhd8ed1ab_0" }
-kiwisolver = { version = "==1.4.2", build = "py38h43d8883_1" }
-ld_impl_linux-64 = { version = "==2.38", build = "h1181459_1" }
-libffi = { version = "==3.3", build = "he6710b0_2" }
-libgcc-ng = { version = "==11.2.0", build = "h1234567_0" }
-libgfortran-ng = { version = "==7.5.0", build = "ha8ba4b0_17" }
-libgfortran4 = { version = "==7.5.0", build = "ha8ba4b0_17" }
-libgomp = { version = "==11.2.0", build = "h1234567_0" }
-libiconv = { version = "==1.17", build = "h166bdaf_0" }
-liblapack = { version = "==3.9.0", build = "12_linux64_mkl" }
-libpng = { version = "==1.6.37", build = "h21135ba_2" }
-libprotobuf = { version = "==3.20.1", build = "h4ff587b_0" }
-libsodium = { version = "==1.0.18", build = "h7b6447c_0" }
-libstdcxx-ng = { version = "==11.2.0", build = "h1234567_0" }
-libtiff = { version = "==4.0.10", build = "hc3755c2_1005" }
-libuuid = { version = "==2.32.1", build = "h7f98852_1000" }
-libuv = { version = "==1.40.0", build = "h7b6447c_0" }
-libxcb = { version = "==1.13", build = "h7f98852_1004" }
-libxml2 = { version = "==2.9.10", build = "h68273f3_2" }
-lmdb = { version = "==0.9.29", build = "h2531618_0" }
-lz4-c = { version = "==1.9.3", build = "h9c3ff4c_1" }
-markdown = { version = "==3.3.4", build = "py38h06a4308_0" }
-markupsafe = { version = "==2.1.1", build = "py38h0a891b7_1" }
-matplotlib-base = { version = "==3.4.3", build = "py38hf4fb855_1" }
-matplotlib-inline = { version = "==0.1.2", build = "pyhd3eb1b0_2" }
-multidict = { version = "==5.2.0", build = "py38h7f8727e_2" }
-ncurses = { version = "==6.3", build = "h7f8727e_2" }
-nest-asyncio = { version = "==1.5.5", build = "py38h06a4308_0" }
-nglview = { version = "==3.0.8", build = "pyh1da8cd4_0" }
-oauthlib = { version = "==3.2.0", build = "pyhd3eb1b0_0" }
-olefile = { version = "==0.46", build = "pyh9f0ad1d_1" }
-openbabel = { version = "==3.1.1", build = "py38hf4b5c11_1" }
-openssl = { version = "==1.1.1w", build = "h7f8727e_0" }
-packaging = { version = "==21.3", build = "pyhd3eb1b0_0" }
-pandas = { version = "==1.4.2", build = "py38h47df419_1" }
-parso = { version = "==0.8.3", build = "pyhd3eb1b0_0" }
-pcre = { version = "==8.45", build = "h9c3ff4c_0" }
-pexpect = { version = "==4.8.0", build = "pyhd3eb1b0_3" }
-pickleshare = { version = "==0.7.5", build = "pyhd3eb1b0_1003" }
-pillow = { version = "==6.2.1", build = "py38h6b7be26_0" }
-pip = { version = "==21.2.4", build = "py38h06a4308_0" }
-pixman = { version = "==0.38.0", build = "h516909a_1003" }
-prompt-toolkit = { version = "==3.0.20", build = "pyhd3eb1b0_0" }
-protobuf = { version = "==3.20.1", build = "py38h295c915_0" }
-psutil = { version = "==5.8.0", build = "py38h27cfd23_1" }
-pthread-stubs = { version = "==0.4", build = "h36c2ea0_1001" }
-ptyprocess = { version = "==0.7.0", build = "pyhd3eb1b0_2" }
-pure_eval = { version = "==0.2.2", build = "pyhd3eb1b0_0" }
-pyasn1 = { version = "==0.4.8", build = "pyhd3eb1b0_0" }
-pyasn1-modules = { version = "==0.2.8", build = "py_0" }
-pycairo = { version = "==1.21.0", build = "py38h9c00e7a_1" }
-pycparser = { version = "==2.21", build = "pyhd3eb1b0_0" }
-pyg = { version = "==2.0.4", build = "py38_torch_1.10.0_cu113" }
-pygments = { version = "==2.11.2", build = "pyhd3eb1b0_0" }
-pyjwt = { version = "==2.1.0", build = "py38h06a4308_0" }
-pyopenssl = { version = "==21.0.0", build = "pyhd3eb1b0_1" }
-pyparsing = { version = "==3.0.4", build = "pyhd3eb1b0_0" }
-pysocks = { version = "==1.7.1", build = "py38h06a4308_0" }
-python = { version = "==3.8.13", build = "h12debd9_0" }
-python-dateutil = { version = "==2.8.2", build = "pyhd3eb1b0_0" }
-python-lmdb = { version = "==1.2.1", build = "py38h2531618_1" }
-python-louvain = { version = "==0.16", build = "pyhd8ed1ab_0" }
-python_abi = { version = "==3.8", build = "2_cp38" }
-pytorch = { version = "==1.10.1", build = "py3.8_cuda11.3_cudnn8.2.0_0" }
-pytorch-cluster = { version = "==1.6.0", build = "py38_torch_1.10.0_cu113" }
-# pytorch_geometric = { version = "==2.0.0", build = "py38_torch_1.10.0_cu113" }
-pytorch-mutex = { version = "==1.0", build = "cuda" }
-pytorch-scatter = { version = "==2.0.9", build = "py38_torch_1.10.0_cu113" }
-pytorch-sparse = { version = "==0.6.13", build = "py38_torch_1.10.0_cu113" }
-pytorch-spline-conv = { version = "==1.2.1", build = "py38_torch_1.10.0_cu113" }
-pytz = { version = "==2021.3", build = "pyhd3eb1b0_0" }
-pyyaml = { version = "==5.4.1", build = "py38h497a2fe_0" }
-pyzmq = { version = "==22.3.0", build = "py38h295c915_2" }
-rdkit = { version = "==2022.3.2", build = "py38ha829ea6_0" }
-readline = { version = "==8.1.2", build = "h7f8727e_1" }
-reportlab = { version = "==3.5.68", build = "py38hadf75a6_1" }
-requests = { version = "==2.27.1", build = "pyhd3eb1b0_0" }
-requests-oauthlib = { version = "==1.3.0", build = "py_0" }
-rsa = { version = "==4.7.2", build = "pyhd3eb1b0_1" }
-seaborn = { version = "==0.12.2", build = "py38h06a4308_0" }
-six = { version = "==1.16.0", build = "pyhd3eb1b0_1" }
-sqlalchemy = { version = "==1.4.36", build = "py38h0a891b7_0" }
-sqlite = { version = "==3.38.3", build = "hc218d9a_0" }
-stack_data = { version = "==0.2.0", build = "pyhd3eb1b0_0" }
-tensorboard = { version = "==2.6.0", build = "py_1" }
-tensorboard-data-server = { version = "==0.6.0", build = "py38hca6d32c_0" }
-tensorboard-plugin-wit = { version = "==1.6.0", build = "py_0" }
-tk = { version = "==8.6.11", build = "h1ccaba5_1" }
-tornado = { version = "==6.1", build = "py38h27cfd23_0" }
-tqdm = { version = "==4.64.0", build = "py38h06a4308_0" }
-traitlets = { version = "==5.1.1", build = "pyhd3eb1b0_0" }
-typing-extensions = { version = "==4.1.1", build = "hd3eb1b0_0" }
-typing_extensions = { version = "==4.1.1", build = "pyh06a4308_0" }
-urllib3 = { version = "==1.26.9", build = "py38h06a4308_0" }
-wcwidth = { version = "==0.2.5", build = "pyhd3eb1b0_0" }
-werkzeug = { version = "==2.0.3", build = "pyhd3eb1b0_0" }
-wheel = { version = "==0.37.1", build = "pyhd3eb1b0_0" }
-widgetsnbextension = { version = "==4.0.9", build = "pyhd8ed1ab_0" }
-xorg-kbproto = { version = "==1.0.7", build = "h7f98852_1002" }
-xorg-libice = { version = "==1.0.10", build = "h7f98852_0" }
-xorg-libsm = { version = "==1.2.3", build = "hd9c2040_1000" }
-xorg-libx11 = { version = "==1.7.2", build = "h7f98852_0" }
-xorg-libxau = { version = "==1.0.9", build = "h7f98852_0" }
-xorg-libxdmcp = { version = "==1.1.3", build = "h7f98852_0" }
-xorg-libxext = { version = "==1.3.4", build = "h7f98852_1" }
-xorg-libxrender = { version = "==0.9.10", build = "h7f98852_1003" }
-xorg-renderproto = { version = "==0.11.1", build = "h7f98852_1002" }
-xorg-xextproto = { version = "==7.3.0", build = "h7f98852_1002" }
-xorg-xproto = { version = "==7.0.31", build = "h7f98852_1007" }
-xz = { version = "==5.2.5", build = "h7f8727e_1" }
-yacs = { version = "==0.1.6", build = "pyhd3eb1b0_1" }
-yaml = { version = "==0.2.5", build = "h7b6447c_0" }
-yarl = { version = "==1.6.3", build = "py38h27cfd23_0" }
-zeromq = { version = "==4.3.4", build = "h2531618_0" }
-zipp = { version = "==3.8.0", build = "py38h06a4308_0" }
-zlib = { version = "==1.2.12", build = "h7f8727e_2" }
-zstd = { version = "==1.4.9", build = "ha95c52a_0" }
-torchdrug = ">=0.2.1,<0.3"
-conda = ">=23.3.1,<24"
+python = "3.8.*"
+pip = ">=21,<22"
 
-# [feature.diffleop.pypi-dependencies]
+# Core scientific stack
+numpy = "1.22.*"
+scipy = "1.8.*"
+pandas = "1.4.*"
+
+# Chemistry / Bio
+rdkit = "2022.03.*"
+biopython = "1.79.*"
+openbabel = "3.1.*"
+meeko = "*"
+
+# Visualization / notebooks
+jupyterlab = "*"
+ipykernel = "*"
+matplotlib = "3.4.*"
+seaborn = "0.12.*"
+
+# Utilities
+pyyaml = "5.4.*"
+tqdm = "4.64.*"
+easydict = "*"
+yacs = "*"
+requests = "*"
+lmdb = "*"
+scikit-learn = "1.1.*"
+
 [pypi-dependencies]
-alphaspace2 = "==0.1.2"
-astunparse = "==1.6.3"
-configargparser = "==0.0.2"
-cython = "==3.0.5"
-docutils = "==0.17.1"
+# Keep empty for now.
+# alphaspace2 = "*"
+# torchdrug = "==0.1.2"
 fair-esm = "==2.0.0"
-googledrivedownloader = "==0.4"
-intel-openmp = "==2018.0.3"
-isodate = "==0.6.1"
-lightning-utilities = "==0.9.0"
-mdtraj = "==1.9.9"
-meeko = "==0.1.dev3"
-mkl = "==2018.0.3"
-mmcif-pdbx = "==2.0.1"
-networkx = "==2.8"
-ninja = "==1.11.1.1"
-pdb2pqr = "==3.6.2"
-propka = "==3.5.1"
-rdflib = "==6.1.1"
-rdkit-pypi = "==2022.9.5"
-scikit-learn = "==1.1.0"
-scipy = "==1.8.0"
-# setuptools = "==59.5.0"
-threadpoolctl = "==3.1.0"
-torchmetrics = "==1.2.0"
-
-# [environments]
-# diffleop = { features = ["diffleop"], no-default-feature = true }
