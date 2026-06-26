@@ -1,3 +1,10 @@
 # pixi environments
 .pixi/*
 !.pixi/config.toml
+
+*.lmdb
+data/
+checkpoints/
+wandb/
+*.pkl.gz
+*.pyc
