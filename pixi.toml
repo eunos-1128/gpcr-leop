@@ -35,6 +35,9 @@ yacs = "*"
 requests = "*"
 lmdb = "*"
 scikit-learn = "1.1.*"
+jupyter-ai = ">=2.28.4,<3"
+bash_kernel = ">=0.9.3,<0.10"
+jupyterlab-git = ">=0.50.2,<0.51"
 
 [pypi-dependencies]
 # Keep empty for now.
