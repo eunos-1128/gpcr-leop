@@ -7,16 +7,8 @@ platforms = ["linux-64", "linux-aarch64"]
 version = "0.1.0"
 
 [dependencies]
-python = "3.8.*"
+python = "3.11.*"
 pip = ">=21,<22"
-
-# Core scientific stack
-numpy = "1.22.*"
-scipy = "1.8.*"
-pandas = "1.4.*"
-
-# Chemistry / Bio
-rdkit = "2022.03.*"
 biopython = "1.79.*"
 openbabel = "3.1.*"
 meeko = "*"
@@ -24,7 +16,6 @@ meeko = "*"
 # Visualization / notebooks
 jupyterlab = "*"
 ipykernel = "*"
-matplotlib = "3.4.*"
 seaborn = "0.12.*"
 
 # Utilities
@@ -35,7 +26,7 @@ yacs = "*"
 requests = "*"
 lmdb = "*"
 scikit-learn = "1.1.*"
-jupyter-ai = ">=2.28.4,<3"
+jupyter-ai = ">=2.31.7,<3"
 bash_kernel = ">=0.9.3,<0.10"
 jupyterlab-git = ">=0.50.2,<0.51"
 
