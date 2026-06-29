@@ -8,3 +8,4 @@ checkpoints/
 wandb/
 *.pkl.gz
 *.pyc
+.ipynb_checkpoints/
