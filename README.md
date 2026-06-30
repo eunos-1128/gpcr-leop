@@ -1,1 +1,1 @@
-# GPCR-Diffleop
+# GPCR-LEOP
