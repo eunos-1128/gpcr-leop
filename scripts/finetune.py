@@ -81,7 +81,7 @@ def load_base_checkpoint(config, args):
         raise ValueError('Set finetune.checkpoint in config or pass --ckpt_path.')
 
     ckpt_path = resolve_project_path(ckpt_path)
-    ckpt = torch.load(ckpt_path, map_location=args.device)
+    ckpt = torch.load(ckpt_path, map_location=args.device, weights_only=False)
     if not isinstance(ckpt, dict) or 'model' not in ckpt:
         raise ValueError(f'Unsupported checkpoint format: {ckpt_path}')
 
