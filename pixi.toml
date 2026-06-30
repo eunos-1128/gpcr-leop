@@ -3,7 +3,7 @@ authors = ["UENO, M. <eunosium-1128@live.jp>"]
 channels = ["conda-forge"]
 channel-priority = "disabled"
 name = "gpcr-leop"
-platforms = ["linux-64"]
+platforms = [{ platform = "linux-64", cuda = "13.0" }]
 version = "0.1.0"
 
 [dependencies]
