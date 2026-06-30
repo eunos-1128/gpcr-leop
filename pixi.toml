@@ -31,6 +31,7 @@ bash_kernel = ">=0.9.3,<0.10"
 jupyterlab-git = ">=0.50.2,<0.51"
 py3dmol = ">=2.5.4,<3"
 papermill = ">=2.7.0,<3"
+perl = ">=5.32.1,<5.33"
 
 [pypi-dependencies]
 # Keep empty for now.
