@@ -42,3 +42,6 @@ papermill = ">=2.7.0,<3"
 perl = ">=5.32.1,<5.33"
 tensorboard = ">=2.20.0,<3"
 pytorch_cluster = "1.6.3.*"
+
+[system-requirements]
+cuda = "13.0"
