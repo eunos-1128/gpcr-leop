@@ -20,13 +20,9 @@ rdkit = "2024.*"
 numpy = ">=1.26.4,<2"
 scipy = ">=1.17.1,<2"
 pandas = ">=3.0.3,<4"
-
-# Visualization / notebooks
 jupyterlab = "*"
 ipykernel = "*"
 seaborn = "0.12.*"
-
-# Utilities
 pyyaml = "5.4.*"
 tqdm = "4.64.*"
 easydict = "*"
