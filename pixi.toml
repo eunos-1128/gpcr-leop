@@ -29,6 +29,8 @@ scikit-learn = "1.1.*"
 jupyter-ai = ">=2.31.7,<3"
 bash_kernel = ">=0.9.3,<0.10"
 jupyterlab-git = ">=0.50.2,<0.51"
+py3dmol = ">=2.5.4,<3"
+papermill = ">=2.7.0,<3"
 
 [pypi-dependencies]
 # Keep empty for now.
