@@ -41,9 +41,3 @@ py3dmol = ">=2.5.4,<3"
 papermill = ">=2.7.0,<3"
 perl = ">=5.32.1,<5.33"
 tensorboard = ">=2.20.0,<3"
-
-[pypi-dependencies]
-# Keep empty for now.
-# alphaspace2 = "*"
-# torchdrug = "==0.1.2"
-fair-esm = "==2.0.0"
