@@ -2,16 +2,24 @@
 authors = ["UENO, M. <eunosium-1128@live.jp>"]
 channels = ["conda-forge"]
 channel-priority = "disabled"
-name = "gpcr-diffleop"
+name = "gpcr-leop"
 platforms = ["linux-64", "linux-aarch64"]
 version = "0.1.0"
 
 [dependencies]
-python = "3.11.*"
+python = "==3.11"
 pip = ">=21,<22"
 biopython = "1.79.*"
 openbabel = "3.1.*"
 meeko = "*"
+pytorch = "==2.11"
+pytorch_geometric = "2.7.*"
+pytorch_scatter = "2.1.*"
+pytorch_sparse = "0.6.18.*"
+rdkit = "2024.*"
+numpy = ">=1.26.4,<2"
+scipy = ">=1.17.1,<2"
+pandas = ">=3.0.3,<4"
 
 # Visualization / notebooks
 jupyterlab = "*"
@@ -32,6 +40,7 @@ jupyterlab-git = ">=0.50.2,<0.51"
 py3dmol = ">=2.5.4,<3"
 papermill = ">=2.7.0,<3"
 perl = ">=5.32.1,<5.33"
+tensorboard = ">=2.20.0,<3"
 
 [pypi-dependencies]
 # Keep empty for now.
