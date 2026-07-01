@@ -45,6 +45,7 @@ papermill = ">=2.7.0,<3"
 pytest = "*"
 ruff = "*"
 plinder = "*"
+duckdb = "*"
 
 [environments]
 default = []
