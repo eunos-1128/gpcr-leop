@@ -1,6 +1,6 @@
 [workspace]
 authors = ["UENO, M. <eunosium-1128@live.jp>"]
-channels = ["conda-forge"]
+channels = ["conda-forge", "bioconda"]
 channel-priority = "disabled"
 name = "gpcr-leop"
 platforms = [{ platform = "linux-64", cuda = "13.0" }]
@@ -44,6 +44,7 @@ py3dmol = ">=2.5.4,<3"
 papermill = ">=2.7.0,<3"
 pytest = "*"
 ruff = "*"
+plinder = "*"
 
 [environments]
 default = []
