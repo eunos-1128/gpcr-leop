@@ -1,0 +1,31 @@
+name: default
+channels:
+- conda-forge
+- bioconda
+- nodefaults
+dependencies:
+- python 3.11.*
+- pip >=21,<22
+- biopython 1.79.*
+- openbabel 3.1.*
+- meeko *
+- pytorch ==2.11.0 *cuda129*
+- pytorch_geometric 2.7.*
+- pytorch_scatter 2.1.*
+- pytorch_sparse 0.6.18.*
+- rdkit 2024.*
+- numpy >=1.26.4,<2
+- scipy >=1.17.1,<2
+- pandas >=3.0.3,<4
+- pyyaml 5.4.*
+- tqdm 4.64.*
+- easydict *
+- yacs *
+- requests *
+- lmdb *
+- scikit-learn 1.1.*
+- perl >=5.32.1,<5.33
+- tensorboard >=2.20.0,<3
+- pytorch_cluster 1.6.3.*
+- cuda-version 12.9.*
+- python-lmdb >=2.2.1,<3
